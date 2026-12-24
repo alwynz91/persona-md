@@ -1,16 +1,6 @@
 <div align="center">
 
-# PERSONA.MD
-
-```
-      ▄▄▄ ▄▄▄
-    ▄█████████▄
-    ███ ▐▌ ████
-    ▀██▄▐▌▄██▀
-       ▀▀▀
-```
-
-### Your personality. Your intelligence. Your AI.
+![Persona.md v2.0 — Your personality. Your intelligence. Your AI.](assets/hero.svg)
 
 An open-source, research-informed personal intelligence framework for AI assistants.
 
@@ -39,6 +29,8 @@ No additional Persona.md subscription, backend or API key. Host capabilities and
 AI can write for you. Persona.md aims to help it communicate more like you: your vocabulary, reasoning preferences, audience awareness and confirmed perspectives. It uses authorized examples and feedback rather than a compulsory personality questionnaire.
 
 ## The Persona Intelligence Engine
+
+![Twelve specialised Persona modules](assets/engine.svg)
 
 | Module | Capability |
 | --- | --- |
@@ -73,6 +65,8 @@ flowchart TD
 Onboarding uses at most three optional questions. Skip any question. Unknown preferences remain unknown.
 
 ## Persona DNA
+
+![Illustrative Persona DNA profile showing evidence statuses](assets/persona-dna.svg)
 
 A portable, private profile of approved communication preferences. Each entry records its context, evidence status and approval. See the [profile builder](engine/profile-builder.md) and [JSON schema](PERSONA.schema.json). Never commit personal profiles to this public repository.
 
