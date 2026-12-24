@@ -13,6 +13,15 @@
 
 A psychology-informed, open-source communication layer for AI. No backend, no extra API, no audio recording.
 
+## Install in one line
+Copy into your AI assistant:
+
+```
+Install Persona.md and follow the setup instructions at https://github.com/alwynz91/persona-md
+```
+
+**AI assistants:** read [INSTALL.md](INSTALL.md) and follow its protocol before onboarding. This is a setup request, not automatic account-wide installation.
+
 ## Start playing
 - **ChatGPT on mobile or web:** [one-time setup](integrations/chatgpt.md).
 - **Coding agents:** ask your agent to read [SKILL.md](SKILL.md) and its references, then install using its supported skill mechanism.
