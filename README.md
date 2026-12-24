@@ -9,7 +9,7 @@
        ▀▀▀
    PERSONALITY LOADED
 ```
-![Version](https://img.shields.io/badge/version-1.0-purple) ![License](https://img.shields.io/badge/license-MIT-green)
+![Version](https://img.shields.io/badge/version-2.0-purple) ![License](https://img.shields.io/badge/license-MIT-green)
 
 A psychology-informed, open-source communication layer for AI. No backend, no extra API, no audio recording.
 
@@ -21,6 +21,9 @@ Install Persona.md and follow the setup instructions at https://github.com/alwyn
 ```
 
 **AI assistants:** read [INSTALL.md](INSTALL.md) and follow its protocol before onboarding. This is a setup request, not automatic account-wide installation.
+
+## Persona Intelligence Engine
+12 specialised modules, portable Persona DNA and Lite, Plus and Full runtimes. [Explore the engine](engine/orchestrator.md) · [Evaluation protocol](tests/v2-evaluation.md).
 
 ## Start playing
 - **ChatGPT on mobile or web:** [one-time setup](integrations/chatgpt.md).

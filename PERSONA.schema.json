@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Persona DNA",
+  "type": "object",
+  "required": [
+    "version",
+    "preferences"
+  ],
+  "properties": {
+    "version": {
+      "const": "2.0"
+    },
+    "preferences": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "module",
+          "preference",
+          "context",
+          "evidence",
+          "approved"
+        ],
+        "properties": {
+          "module": {
+            "enum": [
+              "linguistics",
+              "behaviour",
+              "reasoning",
+              "emotions",
+              "social-intelligence",
+              "values",
+              "narrative-identity",
+              "decision-making",
+              "creativity",
+              "context-adaptation",
+              "adaptive-learning",
+              "authenticity"
+            ]
+          },
+          "preference": {
+            "type": "string"
+          },
+          "context": {
+            "type": "string"
+          },
+          "evidence": {
+            "enum": [
+              "confirmed",
+              "observed",
+              "tentative",
+              "unknown"
+            ]
+          },
+          "approved": {
+            "type": "boolean"
+          },
+          "provenance": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

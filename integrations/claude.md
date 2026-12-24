@@ -1,0 +1,2 @@
+# Claude
+Use the same one-line command. Follow INSTALL.md; if supported, retain full skill in a project or agent skill mechanism with permission. Otherwise compile self-contained preferences within host limits. No automatic persistence claims.

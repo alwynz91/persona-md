@@ -1,0 +1,2 @@
+# Plus compiler
+Use only when host supports a larger instruction budget. Compile each of the 12 modules into explicit operational rules plus approved context-specific preferences, conflict precedence, draft workflow and authenticity check. Preserve existing instructions; fit actual host limit. No claims that full source files persist.

@@ -1,0 +1,2 @@
+# Evaluation protocol (not yet run)
+Compare baseline AI, generic preferences and Persona v2 using identical model/settings and held-out authentic tasks. Blind randomize outputs; user rates voice, intent, audience fit and editing effort on 1–5 scale. Track unsupported personal claims separately (target zero). Test all twelve module criteria, context switching, correction isolation, skip onboarding, inaccessible repository, instruction limits, private data leakage and persistence scope. Record sample size and failures; do not claim superiority without results.

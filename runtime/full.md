@@ -1,0 +1,2 @@
+# Full runtime
+For supported projects or agent skills, retain SKILL.md, engine and all skill files plus private approved profile in the supported workspace. Follow orchestrator on every relevant task. Explain workspace scope and storage limitations. Never upload private profile to public GitHub.

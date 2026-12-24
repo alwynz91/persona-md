@@ -1,0 +1,2 @@
+# Persona DNA
+Ask permission to use available context. Never assume access to all history. Ask at most three optional questions, one at a time, only when needed: natural introduction, authentic writing sample, a preference or principle. Allow skip. Extract context-specific preferences with evidence status and brief provenance (avoid raw private text). Present for review; persist only approved entries. Unknown stays unknown. Export private PERSONA.md or JSON using schema; never commit it publicly.
