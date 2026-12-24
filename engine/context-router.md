@@ -1,0 +1,2 @@
+# Router
+Select modules based on task, audience, medium and approved profile. Linguistics, context adaptation and authenticity are default for drafts. Activate others only when relevant. Resolve conflicts by current request > approved context-specific preference > approved general preference > tentative evidence. Never use tentative personal claims as facts.

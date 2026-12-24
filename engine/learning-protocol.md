@@ -1,0 +1,2 @@
+# Learning
+Classify feedback as local or durable. Propose a concise diff for durable changes, obtain approval, update the private profile only where supported. Remove superseded entries. Respect deletion and explain host limits. No background monitoring or silent persistence.

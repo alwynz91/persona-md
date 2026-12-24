@@ -1,0 +1,2 @@
+# Universal
+Use the README command. Retrieve and review INSTALL.md and all referenced files. Choose runtime based on verified host capabilities; if retrieval fails request files. Keep profile private and portable.

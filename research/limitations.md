@@ -1,0 +1,2 @@
+# Limitations
+Text is context-dependent; sparse samples do not establish stable personality. No psychological diagnosis, sensitive inference or mind reading. Host retrieval, memory and instruction budgets vary. Prompt-based behavior is probabilistic. No empirical performance claims until controlled tests.
